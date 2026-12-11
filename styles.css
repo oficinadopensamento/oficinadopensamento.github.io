@@ -132,3 +132,44 @@ h1 em{font-style:normal;color:var(--olive)}
  .fr iframe{height:380px}
 }
 @media (max-width:520px){.fr .h span+span{display:none}}
+/* percurso das aulas (página da série) */
+.sala section[id]{scroll-margin-top:118px}
+.alias{display:block;height:0;scroll-margin-top:118px}
+.aulas .intro{position:sticky;top:136px;align-self:start}
+.rev{margin-top:14px;font-size:12px;letter-spacing:.04em;color:#555046}
+.pc-b{display:flex;align-items:baseline;gap:16px;font:400 28px/1.1 "Playfair Display",serif;letter-spacing:-.01em;padding:34px 0 12px;border-bottom:2px solid var(--ink)}
+.pc-b:first-child{padding-top:0}
+.pc-b .cap{color:#555046;font-family:Inter,Arial,sans-serif;flex:none;min-width:64px;white-space:nowrap}
+.pc-l{list-style:none}
+.pc-a{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:6px 18px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.pc-a.sem-n{grid-template-columns:minmax(0,1fr) auto}
+.pc-a .n{font:800 30px/1 "Playfair Display",serif;letter-spacing:-.03em;font-variant-numeric:lining-nums}
+.pc-a .t b{display:flex;align-items:center;gap:10px;font:700 20px/1.2 "Playfair Display",serif}
+.pc-a .t span{display:block;font-size:14px;color:#555046;margin-top:3px}
+.pc-a .t .pas{display:inline-block;margin:0;font-size:9px;color:var(--yel)}
+.pc-a .t .ext{display:inline-block;margin-top:6px;font-size:12px;font-weight:500;color:var(--ink);border-bottom:1px solid var(--ink)}
+.pc-a .t .ext:hover{color:var(--rust);border-bottom-color:var(--rust)}
+.pas{flex:none;font:700 9px/1 Inter,Arial,sans-serif;letter-spacing:.18em;padding:4px 6px 3px;background:var(--ink);color:var(--yel)}
+.bt{display:grid;grid-template-columns:repeat(2,112px);gap:10px}
+.sem-n .bt{grid-template-columns:repeat(2,auto);justify-content:end}
+.pdf{display:inline-flex;flex-direction:column;justify-content:center;min-width:106px;min-height:48px;padding:7px 14px;border:1px solid var(--ink);background:#f4efe4;box-shadow:3px 3px 0 var(--ink);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;transition:transform .15s,box-shadow .15s}
+.pdf small{font-size:10px;font-weight:500;letter-spacing:.02em;text-transform:none;color:#555046;margin-top:2px}
+.pdf.on{background:var(--ink);color:var(--paper)}
+.pdf.on small{color:#b3ad9f}
+.pdf:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
+.pdf.on:hover{box-shadow:5px 5px 0 var(--olive)}
+.drv{display:flex;flex-wrap:wrap;gap:12px;align-content:start}
+.drv a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px;border:1px solid var(--ink);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.drv a:hover{background:var(--ink);color:var(--paper)}
+@media (max-width:900px){.aulas .intro{position:static}.sala section[id],.alias{scroll-margin-top:150px}}
+@media (max-width:640px){
+ .pc-a{grid-template-columns:44px minmax(0,1fr)}
+ .pc-a .n{font-size:24px}
+ .pc-a .bt{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:8px}
+ .pc-a.sem-n .bt{grid-column:1}
+ .pdf{min-width:0}
+ .pc-b{flex-direction:column;gap:6px}
+ .pc-b .cap{width:auto}
+ .pc-b{font-size:24px}
+}
+@media (prefers-reduced-motion:reduce){.pdf{transition:none}}
