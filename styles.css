@@ -173,3 +173,7 @@ h1 em{font-style:normal;color:var(--olive)}
  .pc-b{font-size:24px}
 }
 @media (prefers-reduced-motion:reduce){.pdf{transition:none}}
+/* capa Brasília no Sobre */
+.sobre .capa{grid-column:1/-1;margin:0 0 -16px}
+.sobre .capa img{display:block;width:100%;height:auto;aspect-ratio:2056/765;object-fit:cover}
+@media (max-width:900px){.sobre .capa{margin:0}.sobre .capa img{aspect-ratio:4/3;object-position:56% 50%}}
