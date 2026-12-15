@@ -264,7 +264,7 @@ h1 em{font-style:italic;font-weight:700;color:var(--oliva-tx)}
 .hub b{display:block;font:700 26px/1.1 var(--serif);margin:10px 0 8px}
 .hub span{font-size:15px;color:var(--mute)}
 .hub i{font-style:normal;margin-top:auto;padding-top:14px;font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase}
-.hub .esc{grid-column:1/-1;min-height:0;background:var(--ink);color:var(--paper)}
+.hub .esc{background:var(--ink);color:var(--paper)}
 .hub .esc span{color:var(--mute-dk)}
 .hub .esc .cap{color:var(--ocre)}
 
