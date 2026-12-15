@@ -324,6 +324,16 @@ h1 em{font-style:italic;font-weight:700;color:var(--oliva-tx)}
 .gl dfn{font:700 21px/1.2 var(--serif);font-style:normal}
 .gl p{grid-column:1/-1;max-width:68ch}
 .gl .tag{grid-column:2;grid-row:1;align-self:center}
+.gl .or{grid-column:1/-1;font-size:15px;line-height:1.5;color:var(--mute)}
+.gl .or bdi{font:italic 400 18px/1.3 var(--serif);color:var(--ink)}
+.gl .or bdi[lang="grc"]{font-family:"Noto Serif",Georgia,serif}
+.gl .or bdi[lang="ar"]{font:400 19px/1.4 "Noto Naskh Arabic","Noto Serif",serif}
+.gl .or .tr{font-style:italic}
+.gl .or .li{font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.gl .or bdi+.li,.gl .or .tr+.li{margin-left:4px}
+.gl .or .o1{display:block}
+.filtro.linguas{margin-top:4px}
+.filtro.linguas button{min-height:36px;padding:8px 10px;font-size:11px}
 .gl li[hidden]{display:none}
 .conta{font-size:14px;color:var(--mute);margin:10px 0 0}
 
