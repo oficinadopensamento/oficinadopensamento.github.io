@@ -451,3 +451,14 @@ h1 em{font-style:italic;font-weight:700;color:var(--oliva-tx)}
 @media (max-width:1100px){.sqs{grid-template-columns:1fr}}
 .foot .more+.more{display:table;margin-top:10px}
 @media (max-width:900px){.foot .more+.more{display:flex;margin-top:0}}
+
+/* 2º ano: capa do deck no lugar do botão Slides (de 641 px para cima; no celular fica o botão) */
+.pdf.cvs img{display:none}
+@media (min-width:641px){
+ .pc-a .bt.cvb{grid-template-columns:152px 112px;align-items:center}
+ .pdf.cvs{min-width:0;min-height:0;padding:0;border:0;background:none;box-shadow:none;color:var(--ink);align-items:flex-start}
+ .pdf.cvs img{display:block;width:150px;height:auto;margin-bottom:8px;border:1px solid var(--ink);box-shadow:3px 3px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+ .pdf.cvs small,.pdf.on.cvs small{color:var(--mute)}
+ .pdf.cvs:hover{transform:none;box-shadow:none}
+ .pdf.cvs:hover img{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ocre)}
+}
