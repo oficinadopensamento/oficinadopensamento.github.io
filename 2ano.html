@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 <nav class="nav" aria-label="Principal">
@@ -114,5 +114,25 @@
   </div>
  </div>
 </footer>
+<script>
+(function(){
+var K='op-parou-2ano',sec=document.getElementById('aulas');if(!sec)return;
+var pc=sec.querySelector('.pc'),bar=null;if(!pc)return;
+function mostra(v){
+ var li=/^\d{2}$/.test(v||'')&&document.getElementById('aula-'+v);if(!li)return;
+ var b=li.querySelector('.t b'),t=b?(b.firstChild&&b.firstChild.nodeType===3?b.firstChild.nodeValue:b.textContent).trim():'';
+ if(!bar){bar=document.createElement('a');bar.className='parou';
+  bar.innerHTML='<span><span class="cap">Você parou aqui</span> <b></b></span><span aria-hidden="true">→</span>';
+  pc.insertBefore(bar,pc.firstChild)}
+ bar.href='#aula-'+v;bar.querySelector('b').textContent='Aula '+v+' · '+t;
+}
+[].forEach.call(sec.querySelectorAll('.pc-a'),function(li){
+ var n=li.querySelector('.n');if(!n)return;var num=n.textContent.trim();li.id='aula-'+num;
+ [].forEach.call(li.querySelectorAll('a.pdf'),function(a){a.addEventListener('click',function(){try{localStorage.setItem(K,num)}catch(e){}mostra(num)})});
+});
+var v=null;try{v=localStorage.getItem(K)}catch(e){}
+mostra(v);
+})();
+</script>
 </body>
 </html>
