@@ -34,13 +34,12 @@ section[id],footer[id]{scroll-margin-top:64px}
 
 /* topo */
 .hero{position:relative;min-height:680px}
-.hero .art{position:absolute;top:0;right:0;width:64%;height:100%;object-fit:cover;display:block}
+.hero .art{position:absolute;top:0;right:0;width:64%;height:100%;object-fit:cover;display:block;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%),linear-gradient(180deg,transparent,#000 8%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 12%),linear-gradient(180deg,transparent,#000 8%);mask-composite:intersect}
 .hero .copy{position:relative;z-index:1;width:min(600px,54vw);margin:64px 0 64px calc(var(--gutter) - 24px);padding:44px 48px 40px 24px;background:var(--paper);box-shadow:0 1px 0 rgba(20,19,18,.12)}
 .kick{margin-bottom:22px}
 h1{font:800 clamp(64px,7vw,100px)/.9 var(--serif);letter-spacing:-.04em;text-transform:uppercase}
 h1 em{font-style:italic;font-weight:700;color:var(--oliva-tx)}
 .lead{max-width:42ch;margin:28px 0}
-.art-m{display:none}
 
 /* turmas */
 .turmas{background:var(--ink);color:var(--paper);padding:56px 0 64px}
@@ -114,7 +113,7 @@ h1 em{font-style:italic;font-weight:700;color:var(--oliva-tx)}
  .menu a{font-size:13px;line-height:21px;letter-spacing:.08em;padding:13px 0 11px}
  section[id],footer[id]{scroll-margin-top:96px}
  .hero{min-height:0}
- .hero .art{display:none}
+ .hero .art{position:static;width:100%;height:190px;object-position:45% 48%;-webkit-mask-image:none;mask-image:none}
  .hero .copy{width:auto;margin:0;padding:32px 20px 28px;box-shadow:none}
  .kick{margin-bottom:16px}
  h1{font-size:clamp(44px,14vw,56px);line-height:.92}
@@ -130,7 +129,6 @@ h1 em{font-style:italic;font-weight:700;color:var(--oliva-tx)}
  .tc .d{display:none}
  .tc .go{min-height:40px;padding:0;border:0;font-size:15px;font-weight:600}
  .tc:hover .go{background:none;color:inherit}
- .art-m{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
  .mat{display:block;padding:40px 20px 0}
  .mat .l{padding:0}
  .mat .l::before{margin-bottom:20px}

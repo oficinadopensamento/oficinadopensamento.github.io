@@ -2,7 +2,7 @@
 
 Guia visual do site oficinadopensamento.com.br. Vale para todas as páginas. Os valores abaixo estão em `styles.css`, como variáveis no `:root`. Use sempre o nome da variável, nunca o código da cor solto.
 
-**Direção (dezembro de 2026):** o clássico encontra Brasília. Há colagens de papel com fotos em preto e branco, bustos, colunas e arquitetura da cidade (UnB, Itamaraty, Teatro de Arena), tudo sobre papel bege. A paleta saiu das próprias colagens, que usaram a colagem do Davi diante do Congresso como referência de estilo. Ela fica perto da paleta quente dos slides (Urban Classical).
+**Direção (dezembro de 2026):** o clássico encontra Brasília. Há colagens de papel com fotos em preto e branco, bustos, colunas e arquitetura da cidade (UnB, Congresso, Teatro de Arena), tudo sobre papel bege. A paleta saiu das próprias colagens, que usaram a colagem do Davi diante do Congresso como referência de estilo. Ela fica perto da paleta quente dos slides (Urban Classical).
 
 A versão anterior do site está no ramo `versao-anterior-2026-12-15`.
 
@@ -72,7 +72,7 @@ Todas as imagens são colagens de papel. As que estão em uso:
 
 | Arquivo | Lugar | Tema |
 |---|---|---|
-| `topo.jpg` | Topo da home | Arcos do Itamaraty e coluna dórica |
+| `topo.jpg` | Topo da home (no celular, faixa acima do título) | Pavilhão redondo inspirado no Beijódromo (UnB), árvore do cerrado e duas colunas |
 | `ano1.jpg` | 1º ano | Corredor do ICC (UnB) com ipês roxos e busto grafitado |
 | `ano2.jpg` | 2º ano | Igreja barroca, cúpula de planetário e órbitas em volta do Sol |
 | `ano3.jpg` | 3º ano | Teatro de Arena da UnB como coliseu, com o chão grafitado |
